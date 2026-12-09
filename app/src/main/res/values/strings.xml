@@ -5,6 +5,7 @@
     <string name="notification_service_label">Expressive Cutout notifications</string>
 
     <!-- System event labels shown inside the island -->
+    <string name="speed_widget_title">Velocidad de Internet</string>
     <string name="event_charging_started">Charging</string>
     <string name="event_charging_stopped">Unplugged</string>
     <string name="event_charging_complete">Fully charged</string>

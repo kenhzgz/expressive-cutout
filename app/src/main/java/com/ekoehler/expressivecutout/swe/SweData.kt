@@ -14,4 +14,7 @@ data class SweData(
     val battery: BatteryStatus?,
     val wifi: WifiStatus?,
     val cell: CellStatus?,
+    val totalBps: Long = 0L, // Velocidad de bajada en bytes por segundo (B/s)
+    val hasInternet: Boolean = false, // true si hay WiFi o datos móviles
+
 )

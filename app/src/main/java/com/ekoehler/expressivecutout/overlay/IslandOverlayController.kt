@@ -1,5 +1,6 @@
 package com.ekoehler.expressivecutout.overlay
 
+import com.ekoehler.expressivecutout.events.SpeedBus
 import android.app.ActivityOptions
 import android.app.KeyguardManager
 import android.app.PendingIntent
@@ -414,6 +415,7 @@ class IslandOverlayController(private val context: Context) {
         observeEventColors()
         observeHotspotCard()
         HotspotClients.start(scope)
+        SpeedBus.start(scope, context)
         observeEventDynamicColor()
         observeEventDynamicColorRole()
         observeEventDynamicColorOpacity()
@@ -454,6 +456,7 @@ class IslandOverlayController(private val context: Context) {
         removeOverlay()
         lifecycleOwner.onDestroy()
         HotspotClients.stop()
+        SpeedBus.stop()
         scope.cancel()
     }
 
@@ -1095,6 +1098,7 @@ class IslandOverlayController(private val context: Context) {
                 BatteryBus.status.map { it != null },
                 WifiBus.status.map { it != null },
                 CellBus.status.map { it != null },
+                SpeedBus.status.map { it?.hasInternet == true },
             ) { it.toList() }
                 .distinctUntilChanged()
                 .collect { syncWindowSize() }
@@ -1115,6 +1119,8 @@ class IslandOverlayController(private val context: Context) {
             BatteryBus.status.value,
             WifiBus.status.value,
             CellBus.status.value,
+            SpeedBus.status.value?.bytesPerSecond ?: 0L,
+            SpeedBus.status.value?.hasInternet ?: false,
         )
         val dotsEnabled = permissionDotEnabledState.value || PermissionDotPreviewBus.active.value
         val dotRoomDp = if (dotsEnabled) {

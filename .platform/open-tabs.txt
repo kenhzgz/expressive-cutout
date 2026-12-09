@@ -1,0 +1,15 @@
+#v2
+9
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/expressive-cutout/app/src/main/java/com/ekoehler/expressivecutout/ui/components/BackdropBlur.kt	741	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/expressive-cutout/app/src/main/java/com/ekoehler/expressivecutout/ui/components/BackNavBar.kt	3228	47	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/expressive-cutout/app/src/main/java/com/ekoehler/expressivecutout/ui/components/ExpressiveNavBar.kt	2595	31	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/expressive-cutout/app/src/main/java/com/ekoehler/expressivecutout/ui/screen/PermissionDetailsScreen.kt	5650	127	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/expressive-cutout/app/src/main/java/com/ekoehler/expressivecutout/swe/SweData.kt	630	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/expressive-cutout/app/src/main/java/com/ekoehler/expressivecutout/overlay/IslandOverlayController.kt	53624	1089	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/expressive-cutout/app/src/main/java/com/ekoehler/expressivecutout/events/SpeedBus.kt	860	18	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/expressive-cutout/app/src/main/java/com/ekoehler/expressivecutout/swe/widgets/SpeedWidget.kt	5065	93	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/expressive-cutout/app/src/main/java/com/ekoehler/expressivecutout/swe/SweWidgets.kt	42	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/expressive-cutout/app/src/main/java/com/ekoehler/expressivecutout/ui/screen/SettingScreens/SweWidgetEditor.kt	4934	2	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/expressive-cutout/app/src/main/java/com/ekoehler/expressivecutout/overlay/DynamicIsland.kt	70279	1373	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/expressive-cutout/app/src/main/java/com/ekoehler/expressivecutout/swe/widgets/ExampleWidget.kt	0	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/expressive-cutout/docs/ADD_SWE_WIDGET.md	0	40	text
