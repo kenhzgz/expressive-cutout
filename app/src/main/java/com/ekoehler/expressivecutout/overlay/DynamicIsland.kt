@@ -206,6 +206,7 @@ import com.ekoehler.expressivecutout.data.asHiddenEmptyCutout
 import com.ekoehler.expressivecutout.data.BehaviourSettings
 import com.ekoehler.expressivecutout.events.BatteryStatus
 import com.ekoehler.expressivecutout.events.CellStatus
+import com.ekoehler.expressivecutout.events.SpeedBus
 import com.ekoehler.expressivecutout.events.WifiStatus
 import com.ekoehler.expressivecutout.data.GestureAction
 import com.ekoehler.expressivecutout.data.IconSource
@@ -752,11 +753,15 @@ fun DynamicIsland(
         } else if (!showEmptyCutout) {
             collapsed.asHiddenEmptyCutout(hiddenEmptyWidthPercent)
         } else {
+<<<<<<< HEAD
             val sweData = SweData(
             unreadCounts, battery, wifi, cell,
             speed?.bytesPerSecond ?: 0L,
             speed?.hasInternet ?: false,
         )
+=======
+            val sweData = SweData(unreadCounts, battery, wifi, cell, speed?.bytesPerSecond ?: 0L, speed?.hasInternet ?: false)
+>>>>>>> refs/remotes/origin/internet-speed-widget
             val (left, right) = emptyPillSideWidthsDp(
                 emptyInfo, collapsed.heightDp, density, sweData, emptyDotsLeftDp, emptyDotsRightDp,
                 emptyInfoSideRoomDp(displayWidthDp, cameraRightEdgeDp),
@@ -1382,11 +1387,15 @@ fun DynamicIsland(
                                 EmptyPillInfoContent(
                                     emptyInfo,
                                     collapsed.heightDp,
+<<<<<<< HEAD
                                     SweData(
             unreadCounts, battery, wifi, cell,
             speed?.bytesPerSecond ?: 0L,
             speed?.hasInternet ?: false,
         ),
+=======
+                                    SweData(unreadCounts, battery, wifi, cell, speed?.bytesPerSecond ?: 0L, speed?.hasInternet ?: false),
+>>>>>>> refs/remotes/origin/internet-speed-widget
                                     emptyDotsLeftDp,
                                     emptyDotsRightDp,
                                     sideRoomDp = emptyInfoSideRoomDp(displayWidthDp, cameraRightEdgeDp),

@@ -71,6 +71,7 @@ import com.ekoehler.expressivecutout.data.emptyInfoSideRoomDp
 import com.ekoehler.expressivecutout.data.asHiddenEmptyCutout
 import com.ekoehler.expressivecutout.events.BatteryBus
 import com.ekoehler.expressivecutout.events.CellBus
+import com.ekoehler.expressivecutout.events.SpeedBus
 import com.ekoehler.expressivecutout.events.WifiBus
 import com.ekoehler.expressivecutout.data.DynamicTilePreferences
 import com.ekoehler.expressivecutout.data.EventPreferences
@@ -1098,6 +1099,12 @@ class IslandOverlayController(private val context: Context) {
                 BatteryBus.status.map { it != null },
                 WifiBus.status.map { it != null },
                 CellBus.status.map { it != null },
+<<<<<<< HEAD
+=======
+                // Only the connection's presence changes the pill's width, not the speed
+                // itself: the widget is sized for its worst case, so a per-second tick
+                // would re-size the window for nothing.
+>>>>>>> refs/remotes/origin/internet-speed-widget
                 SpeedBus.status.map { it?.hasInternet == true },
             ) { it.toList() }
                 .distinctUntilChanged()
